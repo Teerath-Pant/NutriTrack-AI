@@ -1,0 +1,14 @@
+{
+  "background": "#0D1117",
+  "surface": "#161B22",
+  "elevated": "#21262D",
+  "border": "#30363D",
+  "accent": "#22C55E",
+  "protein": "#60A5FA",
+  "carbs": "#F59E0B",
+  "fat": "#F97316",
+  "fiber": "#A78BFA",
+  "primary": "#F0F6FC",
+  "secondary": "#8B949E",
+  "error": "#EF4444"
+}
